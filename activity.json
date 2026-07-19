@@ -5,11 +5,11 @@
     "root": "did:keri:EKcZ0vv5QFummr7OVAEA4rIRodgvoiPZGLO3MvxJ1zzO",
     "agent": "did:keri:EL4aRewvwKoEuXlSTzqJybl13Y85Lfm02eqNfZdj0D_s"
   },
-  "head": "7ab3139aa1fbf039535ee9201ec36f37bbc94a1f5876fe6fdfdfdb416d176681",
-  "count": 1,
-  "cumulative_cents": 5,
+  "head": "99b134b6a45837a1d5af24dbfc39f3977c83caf6d89c069ea301c68c30c547bb",
+  "count": 2,
+  "cumulative_cents": 10,
   "as_of": {
-    "ts": "2026-07-19T15:39:29.313955Z"
+    "ts": "2026-07-19T16:20:49.652002Z"
   },
-  "signature": "XzEZGl6zfDc85MJB3YemexI+DlfI9z2j/kfovq0aF33A2iTdUoyY0rP+Qy68GHnQ7tEefGfNdTRgwUooC6rfAA=="
+  "signature": "Saduj10OmLPy/6sP3mN3KTRxVj6c575dhM6MdUQBFNbilaVgY18ElD6zyiWLSA6bSmdAhRTUk5u0Zdp++K47Aw=="
 }
