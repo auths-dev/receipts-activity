@@ -2,14 +2,14 @@
   "version": "activity/v1",
   "suite": "json-canon/ed25519",
   "subject": {
-    "root": "did:keri:EFZXFw8U880ojjshRNb2xtMn57qPEHxG9MyFLaok1ov2",
-    "agent": "did:keri:EPtefRcGghsO4vIhvPU5I93zpjmYuUmAuBDp7qw9LeIZ"
+    "root": "did:keri:EKcZ0vv5QFummr7OVAEA4rIRodgvoiPZGLO3MvxJ1zzO",
+    "agent": "did:keri:EL4aRewvwKoEuXlSTzqJybl13Y85Lfm02eqNfZdj0D_s"
   },
-  "head": "bb94302f16635ad4aa94633ccdc2b832e3983999d90df5f0c558f1d506723b2e",
+  "head": "7ab3139aa1fbf039535ee9201ec36f37bbc94a1f5876fe6fdfdfdb416d176681",
   "count": 1,
   "cumulative_cents": 5,
   "as_of": {
-    "ts": "2026-07-19T15:14:06.883837Z"
+    "ts": "2026-07-19T15:39:29.313955Z"
   },
-  "signature": "cNEJK2qbHFYbI3CPg29Iy445gGf/cRcoezmJOt/Ib4B2NrMQRwzMS0HK/fSnoQ41HknYBYKG52qMN6Bd3kvtDA=="
+  "signature": "XzEZGl6zfDc85MJB3YemexI+DlfI9z2j/kfovq0aF33A2iTdUoyY0rP+Qy68GHnQ7tEefGfNdTRgwUooC6rfAA=="
 }
